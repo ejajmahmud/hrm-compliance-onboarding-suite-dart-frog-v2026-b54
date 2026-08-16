@@ -1,0 +1,15 @@
+name: hrm_compliance_onboarding_suite_dart_frog_v2026_b54
+description: Global Enterprise HRM Onboarding, Compliance & Payroll Suite powered by Dart / Dart Frog & Shelf High-Throughput Server
+version: 1.0.0+1
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  provider: ^6.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
